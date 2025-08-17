@@ -1,0 +1,566 @@
+feature,mutual_info
+num__RAM,0.680887307
+num__Memory,0.656944894
+num__Mobile Height,0.555173752
+num__Battery_,0.395675401
+cat__Front Camera_5MP,0.320364112
+cat__Rear Camera_8MP,0.216082099
+cat__Front Camera_16MP,0.194538599
+cat__Rear Camera_50MP,0.158351696
+cat__Rear Camera_13MP,0.156442075
+cat__Front Camera_0MP,0.152977365
+cat__Front Camera_8MP,0.116032845
+cat__Front Camera_13MP,0.098935206
+cat__Rear Camera_0MP,0.097028391
+cat__Rear Camera_64MP,0.094196603
+cat__Rear Camera_2MP,0.089225229
+cat__Processor__Qualcomm Snapdragon 680,0.084313763
+cat__Rear Camera_48MP,0.082758654
+cat__Processor__SC6531E,0.080500339
+cat__Front Camera_32MP,0.080463209
+cat__Model_REDMI Note 12 Pro 5G,0.070686561
+cat__Model_REDMI 10,0.068010168
+cat__Rear Camera_108MP,0.067282266
+cat__Processor__Unisoc T606,0.061271032
+cat__Model_realme C33 2023,0.060853974
+cat__Processor__Spreadtrum SC9863A1,0.059127777
+cat__Processor__MediaTek Helio G35,0.058893779
+cat__Colour_Force Black,0.056052065
+cat__Model_vivo Y16,0.054881949
+cat__Processor__Mediatek Dimensity 1080,0.052167777
+cat__Model_SAMSUNG Galaxy A23,0.052044232
+cat__Processor__Mediatek Dimensity 900,0.051928302
+cat__Processor__Mediatek Helio A22,0.049709552
+cat__Rear Camera_200MP,0.049425321
+cat__Model_vivo Y100 5G,0.04837803
+num__AI Lens,0.046756083
+cat__Model_Infinix Hot 20 5G,0.046658418
+cat__Colour_Midnight,0.046515676
+cat__Processor__Qualcomm Snapdragon 695 5G,0.046158544
+cat__Model_REDMI 12c,0.046032534
+cat__Colour_Soulful Blue,0.045795106
+cat__Processor__Unisoc T612,0.045275545
+cat__Model_vivo T2 5G,0.04478326
+cat__Model_MOTOROLA e22s,0.044246486
+cat__Rear Camera_12MP,0.043833363
+cat__Processor__Mediatek Dimensity 810 5G,0.043058333
+cat__Processor__UNISOC T700,0.041997639
+cat__Processor__Exynos Octa Core,0.041888167
+cat__Colour_Starlight Black,0.041602807
+cat__Colour_Olive Green,0.041494871
+cat__Colour_Stardust Black,0.041267389
+cat__Model_Google Pixel 7a,0.041095731
+cat__Processor__Qualcomm Snapdragon 4 Gen 1,0.040632829
+cat__Colour_Black Engine,0.040362936
+cat__Colour_Stardust Purple,0.040344101
+cat__Model_POCO F1,0.039956425
+cat__Colour_Speed Black,0.039381067
+cat__Model_realme 10 Pro+ 5G,0.039374271
+cat__Rear Camera_5MP,0.039352028
+cat__Model_micromax,0.038599115
+cat__Processor__Mediatek Helio P35,0.038331961
+cat__Processor__Unisoc Tiger T612 (12 nm),0.038174642
+cat__Colour_Glacier White,0.037804658
+cat__Front Camera_20MP,0.037450522
+cat__Model_realme C31,0.036373452
+cat__Colour_Mint Green,0.036092332
+cat__Colour_Sky Mirror,0.035925674
+cat__Colour_Rocking Black,0.035485006
+cat__Colour_Caribbean Green,0.035322424
+cat__Colour_Steller Black,0.035253224
+cat__Model_REDMI 11 Prime,0.034276431
+cat__Processor__Qualcomm Snapdragon 7+ Gen 2 (4nm),0.03409796
+cat__Colour_Glimmer Black,0.034027079
+cat__Colour_Iris Purple,0.033805535
+cat__Colour_Prism Black,0.033773387
+cat__Colour_Nightsky Green,0.033628075
+cat__Colour_Ice Blue,0.03319198
+cat__Model_vivo T2x 5G,0.033078802
+cat__Colour_Magic Blue,0.032849061
+cat__Colour_Satin Silver,0.032557555
+cat__Processor__Mediatek Dimensity 810,0.031936409
+cat__Processor__Qualcomm Snapdragon 778G,0.031895729
+cat__Colour_Marigold,0.031789761
+cat__Model_MOTOROLA G32,0.031019522
+cat__Colour_Cool Blue,0.030601821
+cat__Model_SAMSUNG Galaxy F23 5G,0.030358735
+cat__Colour_Watery Grey,0.030083402
+cat__Model_MOTOROLA g82 5G,0.029938181
+cat__Colour_Arctic White,0.029659273
+cat__Model_MOTOROLA Edge 40,0.029443343
+cat__Processor__Mediatek Dimensity 1080 5G,0.029405882
+cat__Model_POCO X5 Pro 5G,0.029312013
+cat__Processor__MediaTek Helio G85,0.028916972
+cat__Colour_Racing Blue,0.028438666
+cat__Model_SAMSUNG Galaxy F13,0.028428875
+cat__Model_Infinix Smart 7 HD,0.02837331
+cat__Model_SAMSUNG Galaxy F14 5G,0.028221267
+cat__Model_SAMSUNG M53 5G,0.027814206
+cat__Colour_Ice Dawn,0.027803057
+cat__Processor__Unisoc,0.027350469
+cat__Model_realme C30s,0.027259001
+cat__Processor__Mediatek Dimensity 7200 5G,0.027182693
+cat__Front Camera_12MP,0.026980367
+cat__Processor__Dimensity 810,0.026398498
+cat__Model_Infinix HOT 30i,0.026345349
+cat__Model_SAMSUNG Galaxy A14 5G,0.0262424
+cat__Model_realme Narzo 50A Prime,0.026108945
+cat__Colour_Playful Green,0.026083035
+cat__Model_SAMSUNG Galaxy M04,0.025840281
+cat__Colour_Sea,0.025513712
+cat__Colour_Drizzling Gold,0.025329044
+cat__Model_MOTOROLA g73 5G,0.025129794
+cat__Colour_Yellow,0.024616866
+cat__Model_REDMI Note 10 Lite,0.024192698
+cat__Processor__Google Tensor,0.02408563
+cat__Colour_Matte black,0.024027575
+cat__Model_realme C25s,0.023973223
+cat__Colour_Sunlight Orange,0.023669017
+cat__Colour_Dark Matter,0.023647957
+cat__Processor__Mediatek Helio G85,0.023592889
+cat__Processor__Helio G25,0.023576651
+cat__Colour_Rush Black,0.023079153
+cat__Processor__Octa Core,0.022929927
+cat__Model_SAMSUNG Galaxy A54 5G,0.022690247
+cat__Model_Tecno Spark Go 2023,0.022665584
+cat__Colour_Lake Blue,0.022590359
+cat__Colour_Midnight Blue,0.022451506
+cat__Colour_Denim Black,0.022120573
+cat__Front Camera_10MP,0.021893616
+cat__Model_realme 10 Pro 5G,0.02175262
+cat__Colour_Metallic White,0.021728428
+cat__Colour_Dark Red,0.021709094
+cat__Colour_Racing Silver,0.021615736
+cat__Model_micromax 3,0.021573036
+cat__Model_POCO C31,0.021424657
+cat__Model_SAMSUNG Galaxy A34 5G,0.021412042
+cat__Model_Infinix Smart 6 HD,0.021118913
+cat__Model_redmi min,0.021062778
+cat__Colour_Nebula Purple,0.020918391
+cat__Processor__Qualcomm Snapdragon 695,0.020692383
+cat__Colour_DawnBlue,0.020593654
+cat__Model_realme 9i 5G,0.020534023
+cat__Processor__Dimensity 8200,0.020466219
+cat__Model_vivo V23 5G,0.020398016
+cat__Model_realme narzo 50i Prime,0.020269007
+cat__Processor__Mediatek Helio G35,0.020197341
+cat__Processor__Qualcomm Snapdragon 680 (SM6225),0.020098209
+cat__Processor__MTK Dimensity 700,0.019832621
+cat__Model_Infinix Hot 12,0.019816742
+cat__Colour_Cyber Black,0.019758766
+cat__Processor__Helio G88,0.019700691
+cat__Processor__Helio G36,0.019598585
+cat__Colour_Noble Black,0.019487337
+cat__Model_POCO F5 5G,0.019451613
+cat__Colour_Starry Sky,0.019391551
+cat__Colour_SLATE GREY,0.019360065
+cat__Colour_Royal Blue,0.019205351
+cat__Model_MOTOROLA Edge 30 Fusion,0.019146632
+cat__Colour_Frost White,0.019032813
+cat__Model_SAMSUNG Galaxy S22 Plus 5G,0.018892849
+cat__Processor__Exynos 850,0.018870027
+cat__Model_MOTOROLA e13,0.018826727
+cat__Processor__Mediatek G96,0.018668636
+cat__Colour_Dancing waves,0.018616635
+cat__Processor__Dimensity 8100,0.018531615
+cat__Colour_White Lily,0.018032443
+cat__Model_MOTOROLA g52,0.017964462
+cat__Colour_M3),0.017676039
+cat__Colour_Astral White,0.017328189
+cat__Model_REDMI Note 9,0.017286323
+cat__Colour_Night Sea,0.017153017
+cat__Colour_Icy Blue,0.017034994
+cat__Model_Infinix Zero 5G 2023,0.016995986
+cat__Colour_Midnight Galaxy,0.016955916
+cat__Processor__Dimensity 6020,0.016942127
+cat__Model_realme 8i,0.016908234
+cat__Colour_Forest Green,0.016747278
+cat__Colour_Watery Blue,0.016541122
+cat__Colour_Flame Red,0.016389364
+cat__Colour_Alpine White,0.016386823
+cat__Model_MOTOROLA g31,0.016375645
+cat__Model_vivo V25 Pro 5G,0.016254439
+cat__Colour_Stardust White,0.016213881
+cat__Processor__SEC S5E8535 (Exynos 1330),0.015934109
+cat__Processor__MediaTek Helio A20,0.015927548
+cat__Colour_Frosted Blue,0.015672113
+cat__Model_REDMI Note 11,0.015590741
+cat__Model_SAMSUNG Galaxy A23 5G,0.015569475
+cat__Colour_Turbo Black,0.015411263
+cat__Model_vivo T1 Pro 5G,0.015150666
+cat__Model_MOTOROLA g22,0.014922792
+cat__Processor__Qualcomm Snapdragon 888,0.014721978
+cat__Colour_Space Black,0.014705536
+cat__Colour_Aquamarine Blue,0.014699917
+cat__Processor__MediaTek Helio G95,0.014622052
+cat__Colour_Awesome Violet,0.0144233
+cat__Model_realme Narzo 30 Pro 5G,0.014296794
+cat__Colour_Light Green,0.014258413
+cat__Model_REDMI Note 11T 5G,0.014225589
+cat__Colour_Clash White,0.014181112
+cat__Colour_Coral Green,0.013534569
+cat__Processor__MediaTek Helio G70,0.013267314
+cat__Model_Infinix Zero 20,0.013234039
+cat__Colour_Prime Black,0.013124392
+cat__Model_MOTOROLA g72,0.013108811
+cat__Colour_Uyuni Blue,0.013092621
+cat__Colour_Snow,0.012980772
+cat__Colour_Matte Charcoal,0.012972463
+cat__Colour_Steel Black,0.012795857
+cat__Colour_Sunrise Gold,0.012699055
+cat__Processor__Qualcomm Snapdragon 845,0.012684278
+cat__Model_OPPO A17,0.012652595
+cat__Processor__Snapdragon 680,0.012430912
+cat__Colour_Scarlet Red,0.012393884
+cat__Colour_Endless Black,0.012236016
+cat__Model_OPPO F21 Pro,0.012177307
+cat__Processor__Qualcomm Snapdragon 695 (SM6375),0.012063604
+cat__Colour_Steel Blue,0.011987896
+cat__Colour_DEEP GRAY,0.011939766
+cat__Colour_Moonlight Shadow,0.011927236
+cat__Model_realme C30,0.011780584
+cat__Processor__Unisoc SC9863A,0.011702156
+cat__Colour_Midnight Black,0.011630008
+cat__Colour_Midnight Gray,0.011629552
+cat__Colour_Gold,0.011621955
+cat__Colour_Glacial Green,0.01118845
+cat__Colour_Dawn Gold,0.011054496
+cat__Colour_Speed Blue,0.01082106
+cat__Colour_Azure Glow,0.010729724
+cat__Model_Google Pixel 6a,0.010688154
+cat__Colour_Lunar Black,0.010678038
+cat__Colour_Rainy Night,0.010670679
+cat__Model_Tecno Spark 9T,0.010548627
+cat__Processor__0 0 0 208MHz,0.010480666
+cat__Colour_Cross Black,0.010469618
+cat__Colour_SapphireBlack,0.0102176
+cat__Processor__Android,0.010037867
+cat__Model_POCO C50,0.009903919
+cat__Processor__Snapdragon 8 Gen 1,0.00990198
+cat__Processor__Spreadtrum,0.00976805
+cat__Colour_Oxygen Green,0.00973808
+cat__Colour_Deep Ocean Blue,0.009712755
+cat__Model_itel A60,0.009643378
+cat__Model_REDMI Note 12 5G,0.009608268
+cat__Processor__Snapdragon 685,0.009182094
+cat__Colour_Elegant Black,0.009086364
+cat__Colour_Quick Silver,0.009046931
+cat__Model_I Kall Z19Pro Flash blue,0.008837057
+cat__Colour_Sandy Gold,0.008771002
+cat__Processor__Mediatek Helio G37,0.008752632
+cat__Model_MOTOROLA Edge 30 Ultra,0.008702373
+cat__Colour_Light Silver,0.008552535
+cat__Processor__Qualcomm Snapdragon 750G,0.008458928
+cat__Colour_Prime Blue,0.008291474
+cat__Colour_Aurora Blue,0.008282787
+cat__Processor__6 Core,0.008072359
+cat__Processor__G37,0.007879816
+cat__Processor__MediaTek G35,0.007866621
+cat__Colour_Sky Blue,0.007852125
+cat__Model_Tecno Pova 3,0.007750827
+cat__Colour_Snowfall,0.007739531
+cat__Processor__Mediatek Helio G99,0.007671201
+cat__Model_vivo Y75,0.007533232
+cat__Processor__Mediatek Helio G99 Octa Core,0.00741959
+cat__Colour_Country Green,0.007220264
+cat__Model_SAMSUNG Galaxy A04e,0.00721164
+cat__Model_OPPO Reno8T 5G,0.007187248
+cat__Model_OPPO A17k,0.007003079
+cat__Processor__Tensor G2,0.006894097
+cat__Colour_Emerald Green,0.00686319
+cat__Colour_Sunrise Orange,0.00679435
+cat__Colour_Blade Silver,0.00654985
+cat__Colour_Charcoal Grey,0.006516204
+cat__Processor__Helio G99,0.006485558
+cat__Colour_White,0.006413449
+"cat__Processor__Exynos 1330, Octa Core ",0.006296891
+cat__Processor__Qualcomm Snapdragon 8 Gen 1,0.006186904
+cat__Colour_Glowing Black,0.005955245
+cat__Model_realme 8,0.005809798
+cat__Processor__Unisoc T610,0.005764272
+cat__Model_REDMI Note 12 Pro+ 5G,0.005605837
+cat__Colour_Oxygen Blue,0.005552445
+cat__Colour_Creamy White,0.005418307
+cat__Colour_Power Black,0.00539584
+cat__Colour_Stripe Black,0.005394998
+cat__Colour_Atlantic Blue,0.005376799
+cat__Model_SAMSUNG Galaxy S21 FE 5G,0.005294108
+cat__Colour_Pure Black,0.00528875
+cat__Colour_Metaverse Blue,0.005264572
+cat__Colour_Mystique Blue,0.005197562
+cat__Colour_Glacier Blue,0.004901465
+cat__Model_REDMI A1+,0.004533496
+cat__Model_MOTOROLA G62 5G,0.004348239
+cat__Colour_VertMenthe,0.004319822
+cat__Colour_Turquoise Cyan,0.004136395
+cat__Processor__MediaTek Helio G96,0.00406147
+cat__Processor__Unisoc Tiger T616,0.003955531
+cat__Colour_Starry Black,0.00393199
+cat__Model_realme C21Y,0.003872864
+cat__Model_OnePlus Nord 2T 5G,0.00355441
+cat__Colour_Blaster Green,0.003464251
+cat__Model_vivo Y56 5G,0.003463448
+cat__Colour_Dark Green,0.003451522
+cat__Colour_Sunshower,0.003353338
+cat__Colour_Nebula Green,0.003122277
+cat__Processor__ios,0.003099446
+cat__Colour_Dark Blue,0.003068639
+cat__Colour_Mithril Grey,0.003002987
+cat__Processor__MediaTek Helio A22,0.002951235
+cat__Model_realme Narzo 30,0.002928889
+cat__Processor__Mediatek Helio G95,0.002455004
+cat__Colour_Cool Grey,0.002338909
+cat__Model_vivo Y35,0.002271297
+cat__Colour_Cosmic Black,0.002236858
+cat__Model_realme 10,0.002123689
+cat__Colour_Meteor Grey,0.002066231
+cat__Colour_Blue,0.001825064
+cat__Model_OnePlus Nord,0.001823544
+cat__Colour_Pacific Blue,0.001725168
+cat__Processor__Snapdragon 695,0.001687615
+cat__Model_POCO M5,0.001645103
+cat__Front Camera_50MP,0.001558273
+cat__Model_Tecno Pop 5 Pro,0.001500927
+cat__Colour_Jade White,0.001275212
+cat__Colour_Paper White,0.000984579
+cat__Colour_OMG Black,0.000953219
+cat__Front Camera_2MP,0.000826243
+cat__Processor__Qualcomm Snapdragon 778G 5G Mobile Platform,0.000760289
+cat__Colour_Sunset Orange,0.000649205
+cat__Processor__Unisoc SC9863A/ Unisoc SC9863A1,0.000621606
+cat__Processor__Qualcomm Snapdragon 778G+,0.000595008
+cat__Colour_Stealth Black,0.000406179
+cat__Model_OPPO A77,0.000401002
+cat__Model_vivo T1 44W,0.00018597
+cat__Colour_Origin Blue,0.0001559
+cat__Model_POCO X4 Pro 5G,0.000120666
+cat__Processor__Mediatek Dimensity 1300,5.14E-05
+cat__Processor__Qualcomm Snapdragon 865,0
+cat__Model_Infinix NOTE 12i,0
+cat__Model_Infinix Hot 12 Pro,0
+cat__Processor__Qualcomm Snapdragon 778G Plus,0
+cat__Colour_Heart Of Ocean,0
+cat__Colour_Grey,0
+cat__Colour_Green Fantasy,0
+cat__Colour_Green Apple,0
+cat__Colour_Gray Shadow,0
+cat__Colour_Matte Black,0
+cat__Colour_Marine Blue,0
+cat__Colour_Lucent White,0
+cat__Model_Infinix Hot 11,0
+cat__Colour_Light Blue,0
+cat__Colour_Lemongrass,0
+cat__Colour_Lavender Blue,0
+cat__Colour_Laser Black,0
+cat__Colour_Jaguar Black,0
+cat__Colour_Mirror Black,0
+cat__Colour_Mineral Gray,0
+cat__Colour_Meterorite Grey,0
+cat__Colour_Meteorite Grey,0
+cat__Colour_Meteor Black,0
+cat__Colour_Metallic Rose,0
+cat__Colour_Metal Black,0
+cat__Colour_Eco Black,0
+cat__Colour_GOAT Green,0
+cat__Colour_Frosted Green,0
+cat__Colour_Frost Blue,0
+cat__Colour_Flashy Black,0
+cat__Colour_Flash Blue,0
+cat__Model_MOTOROLA Edge 30,0
+cat__Model_LAVA Z21,0
+cat__Model_LAVA Z2,0
+cat__Colour_Orange Shimmer,0
+cat__Colour_Orange,0
+cat__Colour_Opal Green,0
+cat__Colour_Onyx Black,0
+cat__Colour_Obsidian Black,0
+cat__Colour_Obsidian,0
+cat__Colour_Nitro Blaze,0
+cat__Colour_Lightsaber Green,0
+cat__Colour_Nebula Blue,0
+cat__Colour_Navy Blue,0
+cat__Model_POCO M4 Pro,0
+cat__Model_POCO M4 5G,0
+cat__Model_POCO M3 Pro 5G,0
+cat__Model_POCO C55,0
+cat__Model_POCO C51,0
+cat__Colour_Phantom Blue,0
+cat__Colour_Phantom Black,0
+cat__Colour_Pearly White,0
+cat__Colour_Pearl White,0
+cat__Colour_Peach,0
+cat__Colour_Cyan,0
+cat__Model_REDMI Note 12,0
+cat__Model_REDMI Note 11S,0
+cat__Model_REDMI Note 10S,0
+cat__Model_REDMI K50i 5G,0
+cat__Model_REDMI 9 Activ,0
+cat__Colour_Fantasy Purple,0
+cat__Colour_Electric Blue,0
+cat__Colour_Purple,0
+cat__Colour_Punk Black,0
+cat__Colour_Polar Blue,0
+cat__Colour_Polar Black,0
+cat__Model_REDMI 10A SPORT,0
+cat__Model_REDMI 10 Prime 2022,0
+cat__Model_POCO X5 5G,0
+cat__Colour_CHARCOAL BLACK,0
+cat__Colour_Eclipse Black,0
+cat__Colour_Diamond White,0
+cat__Colour_Deepsea Luster,0
+cat__Colour_Aurora Gold,0
+cat__Colour_Cosmic grey,0
+cat__Colour_Coral Orange,0
+cat__Colour_Copper Blush,0
+cat__Colour_Charcoal,0
+cat__Colour_Chalk,0
+cat__Colour_Carbon Gray,0
+cat__Colour_Carbon Black,0
+cat__Model_POCO M4 Pro 5G,0
+cat__Colour_Silver,0
+cat__Colour_Silk Blue,0
+cat__Colour_Shadow Gray,0
+cat__Colour_Sailing Blue,0
+cat__Colour_Racing Black,0
+cat__Colour_Stripe Blue,0
+cat__Colour_Stellar Black,0
+cat__Colour_Starry Purple,0
+cat__Colour_Space Blue,0
+cat__Colour_Solar Gold,0
+cat__Colour_Snowstorm White,0
+cat__Model_vivo Y33s,0
+cat__Colour_Brown,0
+cat__Colour_Blue Marble,0
+cat__Colour_Black,0
+cat__Colour_Baby Blue,0
+cat__Colour_B.A.E. Purple,0
+cat__Colour_Azure Blue,0
+cat__Colour_Awesome Silver,0
+cat__Colour_Awesome Lime,0
+cat__Colour_Awesome Graphite,0
+cat__Colour_Aurora Green,0
+cat__Colour_Velocity Wave,0
+cat__Colour_UYUNI BLUE,0
+cat__Colour_Turbo Cyan,0
+cat__Colour_Tahiti Gold,0
+cat__Colour_Supersonic Black,0
+cat__Colour_Supernova Green,0
+cat__Model_Infinix HOT 20 Play,0
+cat__Processor__Qualcomm Snapdragon 720G,0
+cat__Colour_Sunrise Copper,0
+cat__Colour_Atlantic Green,0
+cat__Colour_Astral Black,0
+cat__Colour_Arctic Blue,0
+cat__Colour_Aqua Blue,0
+cat__Colour_Agate Black,0
+cat__Colour_7Â° Purple,0
+cat__Model_vivo Y565G,0
+cat__Processor__Qualcomm Snapdragon 439,0
+cat__Processor__Qualcomm SM6225 Snapdragon 680 4G (6 nm),0
+cat__Colour_Submariner Black,0
+cat__Model_MOTOROLA g42,0
+cat__Front Camera_44MP,0
+cat__Processor__Unisoc T612 processor,0
+cat__Rear Camera_40MP,0
+cat__Rear Camera_32MP,0
+cat__Rear Camera_16MP,0
+cat__Colour_chalk,0
+cat__Colour_Wildcat Blue,0
+cat__Colour_Waterfall Blue,0
+cat__Model_realme 9 5G SE,0
+cat__Model_vivo Y21T,0
+cat__Model_vivo Y1s,0
+cat__Model_vivo Y12G,0
+cat__Model_vivo V27 5G,0
+cat__Model_vivo V25 5G,0
+cat__Model_Infinix Note 12 Pro 5G,0
+cat__Model_redmi max,0
+cat__Model_realme Narzo N55,0
+cat__Model_realme Narzo 50i Prime,0
+cat__Model_realme Narzo 50i,0
+"cat__Processor__Exynos 1380, Octa Core ",0
+cat__Processor__Dimensity 8020,0
+"cat__Processor__Dimensity 1080, Octa Core ",0
+"cat__Processor__2GHz, Quad Core ",0
+cat__Front Camera_60MP,0
+cat__Processor__MediaTek G37,0
+cat__Processor__MediaTek Dimensity 800U,0
+cat__Processor__MediaTek Dimensity 700,0
+cat__Processor__MediaTek,0
+cat__Processor__MT6260A,0
+cat__Processor__IOS,0
+cat__Processor__Helio G85,0
+cat__Processor__Helio A22,0
+cat__Model_Redmi 9A Sport,0
+cat__Model_realme Narzo 50A,0
+cat__Model_realme Narzo 50,0
+cat__Model_APPLE iPhone 14 Plus,0
+cat__Model_realme GT 2,0
+cat__Model_realme C55,0
+cat__Model_realme C35,0
+cat__Model_realme C33,0
+cat__Model_realme C11 2021,0
+cat__Model_realme 9i,0
+cat__Model_realme 9 Pro+ 5G,0
+cat__Processor__Google Tensor G2,0
+cat__Model_OnePlus 8,0
+cat__Model_OPPO F21s Pro,0
+cat__Model_OPPO A78 5G,0
+cat__Model_OPPO A77s,0
+cat__Model_Infinix Smart 6,0
+cat__Model_Nokia C01 Plus,0
+cat__Model_Micromax IN 2C,0
+cat__Model_Micromax 3,0
+cat__Processor__MediaTek Helio G80,0
+cat__Processor__MediaTek Helio G37,0
+cat__Model_realme 9 5G,0
+cat__Model_Infinix Smart 5A,0
+cat__Model_nothing phone 1,0
+cat__Model_micromax 2,0
+cat__Model_micromax 1,0
+cat__Model_Tecno Spark 9,0
+cat__Model_Tecno Spark 8T,0
+cat__Model_APPLE iPhone 12,0
+cat__Processor__Mediatek G99,0
+cat__Processor__Mediatek Dimensity 930,0
+cat__Processor__Mediatek Dimensity 920,0
+cat__Processor__Mediatek Dimensity 700,0
+cat__Model_APPLE iPhone 11,0
+cat__Processor__MediaTek Helio P35,0
+cat__Processor__MediaTek Helio G88,0
+cat__Model_Infinix SMART 7,0
+cat__Model_SAMSUNG Galaxy Z Flip3 5G,0
+cat__Model_SAMSUNG Galaxy F04,0
+cat__Model_SAMSUNG Galaxy A13,0
+cat__Colour_Horizon Blue,0
+cat__Model_Infinix Note 11s Free Fire Edition,0
+cat__Processor__Unisoc T616,0
+cat__Model_Infinix HOT 20 5G,0
+cat__Model_Infinix HOT 12 Play,0
+cat__Model_IQOO Neo 7 5G,0
+cat__Model_I Kall Z19Pro,0
+cat__Model_Google Pixel 7,0
+cat__Model_Infinix Zero 5G 2023 TURBO,0
+cat__Colour_Jade Purple,0
+cat__Colour_Interstellar Glow,0
+cat__Colour_Interstellar Black,0
+cat__Colour_Ink Black,0
+cat__Colour_Infinity Black,0
+cat__Colour_Hyperspace,0
+cat__Model_Infinix Note 12 5G,0
+cat__Processor__SC9863A,0
+cat__Processor__QualcommÂ® Snapdragonâ_x0084_¢ 765G,0
+cat__Processor__Unisoc Spreadtrum SC9863A1,0
+cat__Processor__Qualcomm Snapdragon 888 Octa-Core,0
+cat__Processor__Oxygen OS,0
+cat__Processor__Octa-core(EXYNOS),0
+cat__Processor__Octa-core,0
+cat__Processor__Meditek Helio G37,0
+cat__Processor__Mediatek Helio G96,0
+cat__Processor__Qualcomm Snapdragon 888 +,0
+cat__Processor__Mediatek Helio G88,0
+cat__Model_MOTOROLA g13,0
+cat__Model_MOTOROLA e40,0
+cat__Model_MOTOROLA e32,0
+cat__Processor__Qualcomm Snapdragon 8+ Gen 1,0
+cat__Processor__snapdragon 888,0

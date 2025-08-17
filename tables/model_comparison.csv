@@ -1,0 +1,4 @@
+Model,CV_MAE
+Random Forest,2177.25888
+Linear Regression,2208.125967
+Gradient Boosting,2553.917619
